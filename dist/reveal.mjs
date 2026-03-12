@@ -1905,7 +1905,7 @@ class Ki {
   constructor(e) {
     // The minimum number of milliseconds that must pass between
     // calls to history.replaceState
-    je(this, "MAX_REPLACE_STATE_FREQUENCY", 1e3);
+    je(this, "MAX_REPLACE_STATE_FREQUENCY", 300);
     this.Reveal = e, this.writeURLTimeout = 0, this.replaceStateTimestamp = 0, this.onWindowHashChange = this.onWindowHashChange.bind(this);
   }
   bind() {
